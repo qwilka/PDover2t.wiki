@@ -1,7 +1,7 @@
 Welcome to the PDover2t wiki!
 
 
-[Python] notes.
+[Python](Python) notes.
 
 ### DNV-GL codes and standards
 https://rules.dnvgl.com/servicedocuments/dnvgl/#!/home  
