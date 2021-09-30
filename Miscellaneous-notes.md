@@ -16,3 +16,5 @@ This page is for unsorted miscellaneous notes.
 
 * https://thenavalarch.com/?s=pipeline
 
+* https://github.com/MatthewReid854/reliability
+ * https://reliability.readthedocs.io/en/latest/
